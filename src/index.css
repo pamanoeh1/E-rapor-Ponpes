@@ -1,0 +1,125 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #f8fafc;
+    color: #0f172a;
+  }
+
+  .font-serif-rapor {
+    font-family: "Times New Roman", "Lora", Georgia, serif;
+  }
+
+  .font-mono-tabular {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* F4 / Folio Portrait Print Sheet (215mm x 330mm) */
+.f4-sheet {
+  width: 215mm;
+  min-height: 330mm;
+  padding: 12mm;
+  margin: 0 auto 24px auto;
+  background: #ffffff;
+  color: #000000;
+  box-shadow: 0 4px 24px rgba(15, 23, 42, 0.08);
+  border: 1px solid #e2e8f0;
+  box-sizing: border-box;
+  font-family: "Times New Roman", "Lora", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.38;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+/* F4 / Folio Landscape Print Sheet (330mm x 215mm) for Laporan Akhir Pengasuh */
+.f4-sheet-landscape {
+  width: 330mm;
+  min-height: 215mm;
+  padding: 10mm;
+  margin: 0 auto 24px auto;
+  background: #ffffff;
+  color: #000000;
+  box-shadow: 0 4px 24px rgba(15, 23, 42, 0.08);
+  border: 1px solid #e2e8f0;
+  box-sizing: border-box;
+  font-family: "Plus Jakarta Sans", Arial, sans-serif;
+  font-size: 9pt;
+  line-height: 1.25;
+  page: f4-landscape;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+@page {
+  size: 215mm 330mm;
+  margin: 12mm;
+}
+
+@page f4-landscape {
+  size: 330mm 215mm;
+  margin: 10mm;
+}
+
+@media print {
+  html,
+  body {
+    background: #ffffff !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-container {
+    padding: 0 !important;
+    margin: 0 !important;
+    background: #ffffff !important;
+    overflow: visible !important;
+  }
+
+  .f4-sheet {
+    width: 100% !important;
+    min-height: calc(330mm - 24mm) !important;
+    height: auto !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+    page-break-after: always;
+    break-after: page;
+  }
+
+  .f4-sheet:last-child,
+  .f4-sheet-landscape:last-child {
+    page-break-after: auto;
+    break-after: auto;
+  }
+
+  .f4-sheet-landscape {
+    width: 100% !important;
+    min-height: calc(215mm - 20mm) !important;
+    height: auto !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+    page-break-after: always;
+    break-after: page;
+  }
+
+  thead {
+    display: table-header-group;
+  }
+}

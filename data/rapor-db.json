@@ -1,0 +1,3092 @@
+{
+  "settings": {
+    "schoolName": "PONDOK PESANTREN & PANTI YATAMA NURUL MUHIBBIN",
+    "academicYear": "2026-2027 M",
+    "academicYears": [
+      "2025 / 2026",
+      "2026-2027 M"
+    ],
+    "headmasterName": "KH. Muhammad Bakhiet, AM",
+    "headmasterTitle": "Pimpinan / Pengasuh",
+    "location": "BARABAI",
+    "nilaiMinimal": 6,
+    "skemaKenaikan": "skema_2",
+    "periodicScheme": "bebas",
+    "attendanceWeights": {
+      "hadir": 1,
+      "sakit": 0.8,
+      "izin": 0.5,
+      "alpa": 0
+    },
+    "printTemplate": "executive",
+    "printFormatting": {
+      "fontFamily": "times",
+      "fontSizePt": 14,
+      "lineHeight": 1.38,
+      "tableHeaderBg": "#ecf5ee",
+      "tableHeaderText": "#0f172a",
+      "tableCellPad": "normal",
+      "tableBorderPx": 1,
+      "tableZebra": false,
+      "nilaiLayout": "standar"
+    },
+    "kopSurat": {
+      "enabled": true,
+      "showLogo": true,
+      "line1": "PONDOK PESANTREN & PANTI YATAMA NURUL MUHIBBIN",
+      "line2": "SEKRETARIAT PENDIDIKAN DINIYAH PUTERA",
+      "line3": "Barabai, Kab. Hulu Sungai Tengah, Kalimantan Selatan",
+      "borderStyle": "double",
+      "align": "center",
+      "line1Pt": 12,
+      "line2Pt": 9.5,
+      "textColor": "#000000"
+    },
+    "appLogoUrl": "",
+    "kopLogoUrl": "",
+    "faviconUrl": ""
+  },
+  "adminPinHash": null,
+  "tataTertib": {
+    "tataTertibTitle": "TATA TERTIB SANTRI PUTERA",
+    "tataTertibSubtitle": "PONDOK PESANTREN & PANTI YATAMA\nNURUL MUHIBBIN",
+    "tataTertibItems": [
+      "Selalu mengikuti pelajaran, kegiatan dengan rajin dan tekun serta mengikuti segala peraturan-peraturannya.",
+      "Sholat Fardhu lima waktu berjama'ah di Mushalla sampai selesai wirid dan sholat sunnat sesudahnya (Zhuhur, Magrib dan Isya).",
+      "Membayar iuran dan sumbangan suka rela untuk pengajar sebelum tanggal 05 setiap bulan dan sumbangan sosial setiap hari ahad.",
+      "Mengenakan seragam pondok pesantren apabila menghadiri undangan atas nama pon - pes atau mengikuti pelajaran sehari-hari (pakai sarung, Kemeja lengan Panjang warna putih dan kupiah putih) serta pakaian putih mengikuti pengajian malam selasa dan malam jum'at.",
+      "Memasak, mandi, Qadha hajat, parkir sepeda, tidur, menjemur pakaian dan lain-lain mesti pada tempat yang sudah ditentukan.",
+      "Memelihara kebersihan dan kelestarian Pondok Pesantren dengan tidak membuang sampah sembarangan dan tidak mengotori / merusak bangunan atau sarana lainnya.",
+      "Selalu siap melaksanakan tugas apabila ditunjuk oleh pengasuh, seksi pengajar seperti menghadiri undangan, gotong royong atau kegiatan ibadah serta pendidikan.",
+      "Tidak boleh keluar kompleks pada hari libur sesudah jam 17.00 s/d 06.30 kecuali dapat izin dari petugas sekretariat dan tidak boleh masuk kompleks pada hari dan jam seperti di atas kecuali melapor kepada petugas sekretariat.",
+      "Tidak boleh melakukan kegiatan di luar kamar sesudah jam 22.15 s/d 02.00, untuk Malam Selasa jam 22.45 s/d 02.00 kecuali untuk qadha hajat, bersuci atau kegiatan Ponpes.",
+      "Tidak boleh membawa keluarga atau siapa saja memasuki kawasan asrama sebelum ada izin dari petugas sekretariat.",
+      "Tidak boleh membawa barang yang tidak ada hubungannya dengan pendidikan dan keperluan pondok sehari-hari (seperti HP, Alat-alat mainan dan hiburan) demikian pula tidak boleh membawa buku majalah atau apa saja namanya yang sifatnya hiburan, dongeng, roman, atau ajaran yang tidak sesuai dengan program pendidikan Pondok Pesantren.",
+      "Tidak boleh belajar di luar kompleks sebelum ada izin dari Pengasuh dan tidak boleh menjadi anggota partai / organisasi sosial kemasyarakatan tertentu.",
+      "Tidak boleh merokok bagi santri, baik di dalam kompleks maupun di luar kompleks.",
+      "Tidak boleh bersenda gurau yang mengakibatkan teman yang lain merasa terganggu.",
+      "Tidak ada izin keluar kompleks pada hari tidak libur kecuali santri yang sakit dan dimintakan izin oleh petugas kesehatan atau dijemput orang tua / wali, dan bila keluar kompleks tanpa izin kami anggap berhenti secara tidak hormat.",
+      "Segera melaporkan kepada pengasuh atau pengajar apabila mengetahui santri berbuat mungkar atau yang merusak citra pondok pesantren apabila tidak mampu menegurnya atau tidak berhenti sesudah ditegur baik di dalam atau di luar kompleks.",
+      "Menjaga diri selaku penuntut ilmu dari hal-hal yang merusak atau menurunkan kepercayaan kepada thalabatul ilmi atau lembaga pendidikan pondok pesantren.",
+      "Menjunjung tinggi perintah agama dan menjauhi yang dilarangnya serta tidak melakukan hal - hal yang bertentangan dengan pemerintah / Undang-undang Republik Indonesia."
+    ],
+    "tataTertibClosing": "Demikian tata tertib yang pelaksanaannya diawasi oleh pengasuh, koordinator seksi, seksi keamanan dan ketertiban, santri yang tidak mentaati tata tertib tersebut akan dipanggil oleh pengasuh atau koordinator seksi atau ketua sekamtib untuk diberikan salah satu dari tiga sangsi, diberi teguran / peringatan, diberi hukuman yang sifatnya pembinaan atau diberhentikan dengan tidak hormat.",
+    "ketentuanTitle": "KETERANGAN - KETERANGAN\nTATA TERTIB DISIPLIN PELAJARAN",
+    "fakWajibHeading": "A. FAK WAJIB (NILAI STANDAR RATA-RATA : 6)",
+    "fakWajibList": [
+      "Fiqh",
+      "Tauhid",
+      "Nahwu",
+      "Sharf"
+    ],
+    "izinKeluarHeading": "B. IZIN KELUAR KOMPLEK / IZIN TERLAMBAT MASUK",
+    "izinKeluarItems": [
+      "Sebanyak lebih 10 x dalam 1 tahun, maka akan dikenakan sangsi : Tidak Naik Kelas"
+    ],
+    "izinPelajaranHeading": "C. IZIN TIDAK MENGIKUTI PELAJARAN",
+    "izinPelajaranItems": [
+      "Sebanyak 40 x dalam 1 tahun, Disyaratkan nilai rata-rata Fak Wajib : (6,5) untuk Naik Kelas",
+      "Sebanyak 41 x s/d 50 x dalam 1 tahun, Disyaratkan nilai rata-rata Fak Wajib : (7) untuk Naik Kelas",
+      "Sebanyak 51 x s/d 60 x dalam 1 tahun, Disyaratkan nilai rata-rata Fak Wajib : (7,5) untuk Naik Kelas"
+    ],
+    "tujuanTataTertibHeading": "TUJUAN TATA TERTIB",
+    "tujuanTataTertibText": "Supaya apabila tertinggal pelajaran, seperti karena izin keluar, maka menjadi terpacu mengulang pelajaran kembali, dengan acuan nilai yang sudah ditentukan tersebut dan agar jangan ditinggalkan sama sekali.",
+    "pelanggaranFatalHeading": "PELANGGARAN – PELANGGARAN FATAL",
+    "pelanggaranFatalSubheading": "YANG SANGSINYA DI SKORSING ATAU DIBERHENTIKAN",
+    "pelanggaranFatalItems": [
+      "Mencuri",
+      "Merokok",
+      "Membawa Hp",
+      "Keluar tanpa izin",
+      "Melakukan tindak pidana",
+      "Melakukan hubungan terlarang sesama / lawan jenis",
+      "Mengikuti ajaran / aliran yang bertentangan dengan program pendidikan Pondok Pesantren",
+      "Membawa tamu ke dalam kawasan Pondok tanpa izin dari petugas sekretariat",
+      "Mengajak santri lain untuk melanggar Tata Tertib"
+    ],
+    "nasehatHeading": "NASEHAT - NASEHAT\nPENGASUH",
+    "nasehatItems": [
+      "“Tidak akan sukses seseorang, baik dalam urusan dunia maupun akhirat kecuali dengan disiplin.”",
+      "“Bersungguh-sungguhlah Belajar, Muthala’ah dan Berkelakuan yang baik, karna dengan 3 hal itulah kalian akan sukses menggunakan masa muda.”",
+      "“Kehilangan masa muda itu adalah kehilangan segalanya !”"
+    ],
+    "customHal2KetentuanHtml": "<p style=\"text-align: center\"><b>KETERANGAN - KETERANGAN<br />TATA TERTIB DISIPLIN PELAJARAN</b></p><p><b>A. FAK WAJIB (NILAI STANDAR RATA-RATA : 6)</b></p><ol><li>Fiqh</li><li>Tauhid</li><li>Nahwu</li><li>Sharf</li></ol><p><b>B. IZIN KELUAR KOMPLEK / IZIN TERLAMBAT MASUK</b></p><ul><li>Sebanyak lebih 10 x dalam 1 tahun, maka akan dikenakan sangsi : Tidak Naik Kelas</li></ul><p><b>C. IZIN TIDAK MENGIKUTI PELAJARAN</b></p><ul><li>Sebanyak 40 x dalam 1 tahun, Disyaratkan nilai rata-rata Fak Wajib : (6,5) untuk Naik Kelas</li><li>Sebanyak 41 x s/d 50 x dalam 1 tahun, Disyaratkan nilai rata-rata Fak Wajib : (7) untuk Naik Kelas</li><li>Sebanyak 51 x s/d 60 x dalam 1 tahun, Disyaratkan nilai rata-rata Fak Wajib : (7,5) untuk Naik Kelas</li></ul><p style=\"text-align: center\"><b><u>TUJUAN TATA TERTIB</u></b></p><p style=\"text-align: justify\">Supaya apabila tertinggal pelajaran, seperti karena izin keluar, maka menjadi terpacu mengulang pelajaran kembali, dengan acuan nilai yang sudah ditentukan tersebut dan agar jangan ditinggalkan sama sekali.</p>",
+    "customHal2PelanggaranHtml": "<p style=\"text-align: center\"><b>PELANGGARAN – PELANGGARAN FATAL<br />YANG SANGSINYA DI SKORSING ATAU DIBERHENTIKAN</b></p><ol><li>Mencuri</li><li>Merokok</li><li>Membawa Hp</li><li>Keluar tanpa izin</li><li>Melakukan tindak pidana</li><li>Melakukan hubungan terlarang sesama / lawan jenis</li><li>Mengikuti ajaran / aliran yang bertentangan dengan program pendidikan Pondok Pesantren</li><li>Membawa tamu ke dalam kawasan Pondok tanpa izin dari petugas sekretariat</li><li>Mengajak santri lain untuk melanggar Tata Tertib</li></ol><p style=\"text-align: center\"><br /><b>NASEHAT - NASEHAT<br />PENGASUH</b></p><p style=\"text-align: center\"><i>“Tidak akan sukses seseorang, baik dalam urusan dunia maupun akhirat kecuali dengan disiplin.”</i></p><p style=\"text-align: center\"><i>“Bersungguh-sungguhlah Belajar, Muthala’ah dan Berkelakuan yang baik, karna dengan 3 hal itulah kalian akan sukses menggunakan masa muda.”</i></p><p style=\"text-align: center\"><i>“Kehilangan masa muda itu adalah kehilangan segalanya !”</i></p>",
+    "customHal3TataTertibHtml": "<p style=\"text-align: center\"><b>TATA TERTIB SANTRI PUTERA<br />PONDOK PESANTREN &amp; PANTI YATAMA<br />NURUL MUHIBBIN</b></p><ol><li>Selalu mengikuti pelajaran, kegiatan dengan rajin dan tekun serta mengikuti segala peraturan-peraturannya.</li><li>Sholat Fardhu lima waktu berjama'ah di Mushalla sampai selesai wirid dan sholat sunnat sesudahnya (Zhuhur, Magrib dan Isya).</li><li>Membayar iuran dan sumbangan suka rela untuk pengajar sebelum tanggal 05 setiap bulan dan sumbangan sosial setiap hari ahad.</li><li>Mengenakan seragam pondok pesantren apabila menghadiri undangan atas nama pon - pes atau mengikuti pelajaran sehari-hari (pakai sarung, Kemeja lengan Panjang warna putih dan kupiah putih) serta pakaian putih mengikuti pengajian malam selasa dan malam jum'at.</li><li>Memasak, mandi, Qadha hajat, parkir sepeda, tidur, menjemur pakaian dan lain-lain mesti pada tempat yang sudah ditentukan.</li><li>Memelihara kebersihan dan kelestarian Pondok Pesantren dengan tidak membuang sampah sembarangan dan tidak mengotori / merusak bangunan atau sarana lainnya.</li><li>Selalu siap melaksanakan tugas apabila ditunjuk oleh pengasuh, seksi pengajar seperti menghadiri undangan, gotong royong atau kegiatan ibadah serta pendidikan.</li><li>Tidak boleh keluar kompleks pada hari libur sesudah jam 17.00 s/d 06.30 kecuali dapat izin dari petugas sekretariat dan tidak boleh masuk kompleks pada hari dan jam seperti di atas kecuali melapor kepada petugas sekretariat.</li><li>Tidak boleh melakukan kegiatan di luar kamar sesudah jam 22.15 s/d 02.00, untuk Malam Selasa jam 22.45 s/d 02.00 kecuali untuk qadha hajat, bersuci atau kegiatan Ponpes.</li><li>Tidak boleh membawa keluarga atau siapa saja memasuki kawasan asrama sebelum ada izin dari petugas sekretariat.</li><li>Tidak boleh membawa barang yang tidak ada hubungannya dengan pendidikan dan keperluan pondok sehari-hari (seperti HP, Alat-alat mainan dan hiburan) demikian pula tidak boleh membawa buku majalah atau apa saja namanya yang sifatnya hiburan, dongeng, roman, atau ajaran yang tidak sesuai dengan program pendidikan Pondok Pesantren.</li><li>Tidak boleh belajar di luar kompleks sebelum ada izin dari Pengasuh dan tidak boleh menjadi anggota partai / organisasi sosial kemasyarakatan tertentu.</li><li>Tidak boleh merokok bagi santri, baik di dalam kompleks maupun di luar kompleks.</li><li>Tidak boleh bersenda gurau yang mengakibatkan teman yang lain merasa terganggu.</li><li>Tidak ada izin keluar kompleks pada hari tidak libur kecuali santri yang sakit dan dimintakan izin oleh petugas kesehatan atau dijemput orang tua / wali, dan bila keluar kompleks tanpa izin kami anggap berhenti secara tidak hormat.</li><li>Segera melaporkan kepada pengasuh atau pengajar apabila mengetahui santri berbuat mungkar atau yang merusak citra pondok pesantren apabila tidak mampu menegurnya atau tidak berhenti sesudah ditegur baik di dalam atau di luar kompleks.</li><li>Menjaga diri selaku penuntut ilmu dari hal-hal yang merusak atau menurunkan kepercayaan kepada thalabatul ilmi atau lembaga pendidikan pondok pesantren.</li><li>Menjunjung tinggi perintah agama dan menjauhi yang dilarangnya serta tidak melakukan hal - hal yang bertentangan dengan pemerintah / Undang-undang Republik Indonesia.</li></ol><p style=\"text-align: justify\">Demikian tata tertib yang pelaksanaannya diawasi oleh pengasuh, koordinator seksi, seksi keamanan dan ketertiban, santri yang tidak mentaati tata tertib tersebut akan dipanggil oleh pengasuh atau koordinator seksi atau ketua sekamtib untuk diberikan salah satu dari tiga sangsi, diberi teguran / peringatan, diberi hukuman yang sifatnya pembinaan atau diberhentikan dengan tidak hormat.</p>"
+  },
+  "academicCalendar": {
+    "academicYear": "2026-2027 M",
+    "startYear": 2026,
+    "startMonth": 7,
+    "monthCount": 13,
+    "template": "ugm",
+    "paperSize": "F4",
+    "paperOrientation": "landscape",
+    "customInstitution": "PONDOK PESANTREN & PANTI YATAMA NURUL MUHIBBIN",
+    "customTitle": "KALENDER AKADEMIK TAHUN AJARAN 1447-1448 H / 2026-2027 M",
+    "customSubtitle": "Sekretariat Pendidikan Diniyah Putera · Barabai",
+    "semester1Label": "SEMESTER GANJIL (1)",
+    "semester2Label": "SEMESTER GENAP (2)",
+    "customNotes": "",
+    "events": [
+      {
+        "id": "ev-1",
+        "date": "2026-07-15",
+        "title": "Awal Masuk Pondok & Taaruf Santri Baru",
+        "category": "kegiatan",
+        "color": "#064e3b",
+        "description": "Pembukaan tahun ajaran baru dan penempatan asrama."
+      },
+      {
+        "id": "ev-2",
+        "date": "2026-08-25",
+        "title": "Peringatan Maulid Nabi Muhammad SAW",
+        "category": "hari_besar",
+        "color": "#047857",
+        "description": "Pembacaan Maulid Habsyi & Tausiyah Pengasuh."
+      },
+      {
+        "id": "ev-3",
+        "date": "2026-12-07",
+        "endDate": "2026-12-16",
+        "title": "Ujian Semester I (Ganjil)",
+        "category": "ujian",
+        "color": "#b45309",
+        "description": "Ujian Baca & Tulis Kitab Kuning Semester I."
+      },
+      {
+        "id": "ev-4",
+        "date": "2026-12-21",
+        "title": "Pembagian Rapor Semester I",
+        "category": "rapor",
+        "color": "#d4a017",
+        "description": "Penerimaan rapor hasil evaluasi belajar Semester I."
+      },
+      {
+        "id": "ev-5",
+        "date": "2026-12-22",
+        "endDate": "2026-12-31",
+        "title": "Libur Tengah Tahun Ajaran",
+        "category": "libur",
+        "color": "#991b1b",
+        "description": "Libur semester ganjil pondok pesantren."
+      },
+      {
+        "id": "ev-6",
+        "date": "2027-02-19",
+        "endDate": "2027-03-25",
+        "title": "Pesantren Ramadhan & Libur Idul Fitri",
+        "category": "libur",
+        "color": "#991b1b",
+        "description": "Tugas Bulan Ramadhan"
+      },
+      {
+        "id": "ev-7",
+        "date": "2027-05-17",
+        "endDate": "2027-05-26",
+        "title": "Ujian Akhir Tahun (Semester II)",
+        "category": "ujian",
+        "color": "#b45309",
+        "description": "Ujian evaluasi akhir tahun penentuan kenaikan kelas."
+      },
+      {
+        "id": "ev-8",
+        "date": "2027-06-05",
+        "title": "Pembagian Rapor Kenaikan Kelas & Haflah",
+        "category": "rapor",
+        "color": "#d4a017",
+        "description": "Penyerahan rapor kenaikan kelas dan laporan pengasuh."
+      }
+    ]
+  },
+  "activityLogs": [
+    {
+      "id": "log-2f11116d",
+      "timestamp": "2026-11-26T09:19:43.167Z",
+      "actorRole": "wali_kelas",
+      "actorLabel": "Wali Kelas (Kelas 1A)",
+      "classId": "kelas-1a",
+      "className": "Kelas 1A",
+      "action": "CLASS_LOGIN",
+      "summary": "Wali Kelas (Ustadz Ahmad Fauzi, S.Pd.I) masuk ke ruang kerja Kelas 1A."
+    },
+    {
+      "id": "log-b47d255e",
+      "timestamp": "2026-11-26T09:19:24.805Z",
+      "actorRole": "wali_kelas",
+      "actorLabel": "Wali Kelas (Kelas 1A)",
+      "classId": "kelas-1a",
+      "className": "Kelas 1A",
+      "action": "CLASS_LOGIN",
+      "summary": "Wali Kelas (Ustadz Ahmad Fauzi, S.Pd.I) masuk ke ruang kerja Kelas 1A."
+    },
+    {
+      "id": "log-63719655",
+      "timestamp": "2026-11-26T09:19:11.441Z",
+      "actorRole": "wali_kelas",
+      "actorLabel": "Wali Kelas (Kelas 1A)",
+      "classId": "kelas-1a",
+      "className": "Kelas 1A",
+      "action": "CLASS_LOGIN",
+      "summary": "Wali Kelas (Ustadz Ahmad Fauzi, S.Pd.I) masuk ke ruang kerja Kelas 1A."
+    },
+    {
+      "id": "log-5eaa3909",
+      "timestamp": "2026-11-26T09:16:20.137Z",
+      "actorRole": "wali_kelas",
+      "actorLabel": "Wali Kelas (Kelas 1A)",
+      "classId": "kelas-1a",
+      "className": "Kelas 1A",
+      "action": "CLASS_LOGIN",
+      "summary": "Wali Kelas (Ustadz Ahmad Fauzi, S.Pd.I) masuk ke ruang kerja Kelas 1A."
+    },
+    {
+      "id": "log-27f7d2bb",
+      "timestamp": "2026-11-26T09:15:05.538Z",
+      "actorRole": "wali_kelas",
+      "actorLabel": "Wali Kelas (Kelas 1A)",
+      "classId": "kelas-1a",
+      "className": "Kelas 1A",
+      "action": "CLASS_LOGIN",
+      "summary": "Wali Kelas (Ustadz Ahmad Fauzi, S.Pd.I) masuk ke ruang kerja Kelas 1A."
+    },
+    {
+      "id": "log-6101a5a9",
+      "timestamp": "2026-11-26T09:14:40.840Z",
+      "actorRole": "wali_kelas",
+      "actorLabel": "Wali Kelas (Kelas 1A)",
+      "classId": "kelas-1a",
+      "className": "Kelas 1A",
+      "action": "CLASS_LOGIN",
+      "summary": "Wali Kelas (Ustadz Ahmad Fauzi, S.Pd.I) masuk ke ruang kerja Kelas 1A."
+    },
+    {
+      "id": "log-3fac7f7b",
+      "timestamp": "2026-11-26T09:14:12.272Z",
+      "actorRole": "wali_kelas",
+      "actorLabel": "Wali Kelas (Kelas 1A)",
+      "classId": "kelas-1a",
+      "className": "Kelas 1A",
+      "action": "CLASS_LOGIN",
+      "summary": "Wali Kelas (Ustadz Ahmad Fauzi, S.Pd.I) masuk ke ruang kerja Kelas 1A."
+    },
+    {
+      "id": "log-ad4369de",
+      "timestamp": "2026-11-26T09:13:31.193Z",
+      "actorRole": "wali_kelas",
+      "actorLabel": "Wali Kelas (Kelas 1A)",
+      "classId": "kelas-1a",
+      "className": "Kelas 1A",
+      "action": "CLASS_PIN_SETUP",
+      "summary": "Pengaturan kode akses awal untuk Kelas 1A."
+    },
+    {
+      "id": "log-4b2970ab",
+      "timestamp": "2026-11-26T09:05:54.412Z",
+      "actorRole": "admin",
+      "actorLabel": "Admin Utama",
+      "action": "UPDATE_SETTINGS",
+      "summary": "Memperbarui pengaturan lembaga (KKM 6, skema skema_2, bobot absensi H:1/S:0.8/I:0.5/A:0)."
+    },
+    {
+      "id": "log-77b9d96d",
+      "timestamp": "2026-11-26T09:05:41.889Z",
+      "actorRole": "admin",
+      "actorLabel": "Admin Utama",
+      "action": "SET_ACTIVE_YEAR",
+      "summary": "Mengaktifkan tahun ajaran \"1447-1448 H / 2026-2027 M\" di portal."
+    },
+    {
+      "id": "log-d536548c",
+      "timestamp": "2026-11-26T09:04:59.196Z",
+      "actorRole": "admin",
+      "actorLabel": "Admin Utama",
+      "action": "UPDATE_SETTINGS",
+      "summary": "Memperbarui pengaturan lembaga (KKM 6, skema skema_2, bobot absensi H:1/S:0.8/I:0.5/A:0)."
+    },
+    {
+      "id": "log-873cbbef",
+      "timestamp": "2026-11-26T09:04:56.292Z",
+      "actorRole": "admin",
+      "actorLabel": "Admin Utama",
+      "action": "UPDATE_SETTINGS",
+      "summary": "Memperbarui pengaturan lembaga (KKM 6, skema skema_2, bobot absensi H:1/S:0.8/I:0.5/A:0)."
+    },
+    {
+      "id": "log-7dbc5604",
+      "timestamp": "2026-11-26T09:03:02.553Z",
+      "actorRole": "admin",
+      "actorLabel": "Admin Utama",
+      "action": "SET_ACTIVE_YEAR",
+      "summary": "Mengaktifkan tahun ajaran \"1447-1448 H / 2026-2027 M\" di portal."
+    },
+    {
+      "id": "log-15a7fade",
+      "timestamp": "2026-11-26T09:02:27.296Z",
+      "actorRole": "admin",
+      "actorLabel": "Admin Utama",
+      "action": "SET_ACTIVE_YEAR",
+      "summary": "Mengaktifkan tahun ajaran \"2025 / 2026\" di portal."
+    },
+    {
+      "id": "log-c7f81606",
+      "timestamp": "2026-11-26T09:01:57.347Z",
+      "actorRole": "admin",
+      "actorLabel": "Admin Utama",
+      "action": "ADMIN_LOGIN",
+      "summary": "Admin Utama masuk ke dasbor pengelolaan."
+    },
+    {
+      "id": "log-da6190b4",
+      "timestamp": "2026-11-26T08:16:32.034Z",
+      "actorRole": "admin",
+      "actorLabel": "Admin Utama",
+      "action": "UPDATE_PRINT_PAGES",
+      "summary": "Memperbarui teks halaman cetak Tata Tertib & Ketentuan."
+    },
+    {
+      "id": "log-77899273",
+      "timestamp": "2026-11-26T08:16:30.653Z",
+      "actorRole": "admin",
+      "actorLabel": "Admin Utama",
+      "action": "UPDATE_SETTINGS",
+      "summary": "Memperbarui pengaturan lembaga (KKM 6, skema skema_2, bobot absensi H:1/S:0.8/I:0.5/A:0)."
+    },
+    {
+      "id": "log-41e526d5",
+      "timestamp": "2026-11-26T08:10:57.520Z",
+      "actorRole": "admin",
+      "actorLabel": "Admin Utama",
+      "action": "ADMIN_LOGIN",
+      "summary": "Admin Utama masuk ke dasbor pengelolaan."
+    },
+    {
+      "id": "log-init",
+      "timestamp": "2026-11-26T08:01:25.157Z",
+      "actorRole": "admin",
+      "actorLabel": "Sistem Awal",
+      "action": "INIT_SYSTEM",
+      "summary": "Inisialisasi sistem E-Rapor Nurul Muhibbin & data contoh."
+    }
+  ],
+  "classes": [
+    {
+      "id": "kelas-1a",
+      "name": "Kelas 1A",
+      "tingkat": "Tingkat 1 (Wustha/Ula)",
+      "academicYear": "2026-2027 M",
+      "waliKelas": "Ustadz Ahmad Fauzi, S.Pd.I",
+      "pinHash": "d388df7db73edbb33cc6ed5c282266f7:b163ff0aea7b076818e9721dd00984e257458319d79f8f489ec9ab02847886f719d05a0575c85c2f2ed03477c657ebca4a7aba08b4d0eecfd94b4c94568306ed",
+      "subjects": [
+        {
+          "id": "1a-sub-1",
+          "name": "Shoraf",
+          "order": 1,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "1a-sub-2",
+          "name": "Nahwu",
+          "order": 2,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "1a-sub-3",
+          "name": "Tauhid",
+          "order": 3,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "1a-sub-4",
+          "name": "Fiqh",
+          "order": 4,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "1a-sub-5",
+          "name": "Faraidl",
+          "order": 5,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "1a-sub-6",
+          "name": "Tajwid",
+          "order": 6,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "1a-sub-7",
+          "name": "Akhlaq",
+          "order": 7,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "1a-sub-8",
+          "name": "Tafsir",
+          "order": 8,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "1a-sub-9",
+          "name": "Hadits",
+          "order": 9,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "1a-sub-10",
+          "name": "Tarikh",
+          "order": 10,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "1a-sub-11",
+          "name": "Ushul / Qawa'idl Fiqh",
+          "order": 11,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "1a-sub-12",
+          "name": "Ushul Tafsir",
+          "order": 12,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "1a-sub-13",
+          "name": "Ushul Hadits",
+          "order": 13,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "1a-sub-14",
+          "name": "Balaghah",
+          "order": 14,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "1a-sub-15",
+          "name": "Mantiq",
+          "order": 15,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "1a-sub-16",
+          "name": "Arudl",
+          "order": 16,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "1a-sub-17",
+          "name": "Bahasa Arab",
+          "order": 17,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        }
+      ],
+      "students": [
+        {
+          "id": "st-1a-1",
+          "classId": "kelas-1a",
+          "noInduk": "2026001",
+          "namaLengkap": "Ahmad Zaini Arifin",
+          "statusAktif": "aktif",
+          "jenisKelamin": "Laki-laki",
+          "tempatLahir": "Barabai",
+          "tanggalLahir": "14 Rabiul Awal 1433 H / 7 Februari 2012",
+          "agama": "Islam",
+          "anakKe": "2 (Dua)",
+          "statusKeluarga": "Anak Kandung",
+          "alamatSantri": "Jl. Murakata No. 18, Barabai, Kab. Hulu Sungai Tengah",
+          "diterimaKelas": "1A (Satu A)",
+          "diterimaTanggal": "15 Juli 2026",
+          "sekolahAsalNama": "MIN 1 Hulu Sungai Tengah",
+          "sekolahAsalAlamat": "Barabai, Kalimantan Selatan",
+          "noSttb": "MI-15/00412/2026",
+          "namaAyah": "H. Muhammad Yusuf",
+          "namaIbu": "Hj. Siti Fatimah",
+          "alamatOrtu": "Jl. Murakata No. 18, Barabai, Kab. Hulu Sungai Tengah",
+          "pekerjaanOrtu": "Wiraswasta",
+          "namaWali": "-",
+          "alamatWali": "-",
+          "pekerjaanWali": "-"
+        },
+        {
+          "id": "st-1a-2",
+          "classId": "kelas-1a",
+          "noInduk": "2026002",
+          "namaLengkap": "Muhammad Nuruddin",
+          "statusAktif": "aktif",
+          "jenisKelamin": "Laki-laki",
+          "tempatLahir": "Kandangan",
+          "tanggalLahir": "22 Juni 2012",
+          "agama": "Islam",
+          "anakKe": "1 (Satu)",
+          "statusKeluarga": "Yatim",
+          "alamatSantri": "Desa Sungai Raya, Kec. Sungai Raya, Kab. HSS",
+          "diterimaKelas": "1A (Satu A)",
+          "diterimaTanggal": "15 Juli 2026",
+          "sekolahAsalNama": "SDN 2 Sungai Raya",
+          "sekolahAsalAlamat": "Kandangan, Kab. Hulu Sungai Selatan",
+          "noSttb": "DN-15/00891/2026",
+          "namaAyah": "Alm. Abdurrahman",
+          "namaIbu": "Halimah",
+          "alamatOrtu": "Desa Sungai Raya, Kec. Sungai Raya, Kab. HSS",
+          "pekerjaanOrtu": "Penjahit",
+          "namaWali": "H. Gazali Rahman",
+          "alamatWali": "Desa Sungai Raya, Kab. HSS",
+          "pekerjaanWali": "Petani"
+        },
+        {
+          "id": "st-1a-3",
+          "classId": "kelas-1a",
+          "noInduk": "2026003",
+          "namaLengkap": "Abdullah Syafiq",
+          "statusAktif": "aktif",
+          "jenisKelamin": "Laki-laki",
+          "tempatLahir": "Amuntai",
+          "tanggalLahir": "3 Oktober 2011",
+          "agama": "Islam",
+          "anakKe": "3 (Tiga)",
+          "statusKeluarga": "Anak Kandung",
+          "alamatSantri": "Jl. Norman Umar No. 45, Amuntai, Kab. HSU",
+          "diterimaKelas": "1A (Satu A)",
+          "diterimaTanggal": "15 Juli 2026",
+          "sekolahAsalNama": "SDN Kebun Sari 1",
+          "sekolahAsalAlamat": "Amuntai Tengah, Kalimantan Selatan",
+          "noSttb": "DN-15/00954/2026",
+          "namaAyah": "Ustadz H. Mahfuzh",
+          "namaIbu": "Norlaila",
+          "alamatOrtu": "Jl. Norman Umar No. 45, Amuntai, Kab. HSU",
+          "pekerjaanOrtu": "Guru Agama",
+          "namaWali": "-",
+          "alamatWali": "-",
+          "pekerjaanWali": "-"
+        }
+      ],
+      "grades": [
+        {
+          "studentId": "st-1a-1",
+          "subjectId": "1a-sub-1",
+          "semester": 1,
+          "bacaAngka": 8,
+          "bacaHuruf": "Delapan",
+          "tulisAngka": 8.5,
+          "tulisHuruf": "Delapan Koma Lima",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-1",
+          "subjectId": "1a-sub-1",
+          "semester": 2,
+          "bacaAngka": 8.3,
+          "bacaHuruf": "Delapan Koma Tiga",
+          "tulisAngka": 8.7,
+          "tulisHuruf": "Delapan Koma Tujuh",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-1",
+          "subjectId": "1a-sub-2",
+          "semester": 1,
+          "bacaAngka": 8,
+          "bacaHuruf": "Delapan",
+          "tulisAngka": 7.6,
+          "tulisHuruf": "Tujuh Koma Enam",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-1",
+          "subjectId": "1a-sub-2",
+          "semester": 2,
+          "bacaAngka": 8.3,
+          "bacaHuruf": "Delapan Koma Tiga",
+          "tulisAngka": 7.8,
+          "tulisHuruf": "Tujuh Koma Delapan",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-1",
+          "subjectId": "1a-sub-3",
+          "semester": 1,
+          "bacaAngka": 7,
+          "bacaHuruf": "Tujuh",
+          "tulisAngka": 6.5,
+          "tulisHuruf": "Enam Koma Lima",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-1",
+          "subjectId": "1a-sub-3",
+          "semester": 2,
+          "bacaAngka": 7.3,
+          "bacaHuruf": "Tujuh Koma Tiga",
+          "tulisAngka": 6.7,
+          "tulisHuruf": "Enam Koma Tujuh",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-1",
+          "subjectId": "1a-sub-4",
+          "semester": 1,
+          "bacaAngka": 8,
+          "bacaHuruf": "Delapan",
+          "tulisAngka": 7,
+          "tulisHuruf": "Tujuh",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-1",
+          "subjectId": "1a-sub-4",
+          "semester": 2,
+          "bacaAngka": 8.3,
+          "bacaHuruf": "Delapan Koma Tiga",
+          "tulisAngka": 7.2,
+          "tulisHuruf": "Tujuh Koma Dua",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-1",
+          "subjectId": "1a-sub-5",
+          "semester": 1,
+          "bacaAngka": 8,
+          "bacaHuruf": "Delapan",
+          "tulisAngka": 9,
+          "tulisHuruf": "Sembilan",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-1",
+          "subjectId": "1a-sub-5",
+          "semester": 2,
+          "bacaAngka": 8.3,
+          "bacaHuruf": "Delapan Koma Tiga",
+          "tulisAngka": 9.2,
+          "tulisHuruf": "Sembilan Koma Dua",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-1",
+          "subjectId": "1a-sub-6",
+          "semester": 1,
+          "bacaAngka": 7.5,
+          "bacaHuruf": "Tujuh Koma Lima",
+          "tulisAngka": 9,
+          "tulisHuruf": "Sembilan",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-1",
+          "subjectId": "1a-sub-6",
+          "semester": 2,
+          "bacaAngka": 7.8,
+          "bacaHuruf": "Tujuh Koma Delapan",
+          "tulisAngka": 9.2,
+          "tulisHuruf": "Sembilan Koma Dua",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-1",
+          "subjectId": "1a-sub-7",
+          "semester": 1,
+          "bacaAngka": 8,
+          "bacaHuruf": "Delapan",
+          "tulisAngka": 8.5,
+          "tulisHuruf": "Delapan Koma Lima",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-1",
+          "subjectId": "1a-sub-7",
+          "semester": 2,
+          "bacaAngka": 8.3,
+          "bacaHuruf": "Delapan Koma Tiga",
+          "tulisAngka": 8.7,
+          "tulisHuruf": "Delapan Koma Tujuh",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-1",
+          "subjectId": "1a-sub-8",
+          "semester": 1,
+          "bacaAngka": 7,
+          "bacaHuruf": "Tujuh",
+          "tulisAngka": 8.5,
+          "tulisHuruf": "Delapan Koma Lima",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-1",
+          "subjectId": "1a-sub-8",
+          "semester": 2,
+          "bacaAngka": 7.3,
+          "bacaHuruf": "Tujuh Koma Tiga",
+          "tulisAngka": 8.7,
+          "tulisHuruf": "Delapan Koma Tujuh",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-1",
+          "subjectId": "1a-sub-9",
+          "semester": 1,
+          "bacaAngka": 8,
+          "bacaHuruf": "Delapan",
+          "tulisAngka": 9,
+          "tulisHuruf": "Sembilan",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-1",
+          "subjectId": "1a-sub-9",
+          "semester": 2,
+          "bacaAngka": 8.3,
+          "bacaHuruf": "Delapan Koma Tiga",
+          "tulisAngka": 9.2,
+          "tulisHuruf": "Sembilan Koma Dua",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-1",
+          "subjectId": "1a-sub-10",
+          "semester": 1,
+          "bacaAngka": 8,
+          "bacaHuruf": "Delapan",
+          "tulisAngka": 7,
+          "tulisHuruf": "Tujuh",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-1",
+          "subjectId": "1a-sub-10",
+          "semester": 2,
+          "bacaAngka": 8.3,
+          "bacaHuruf": "Delapan Koma Tiga",
+          "tulisAngka": 7.2,
+          "tulisHuruf": "Tujuh Koma Dua",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-1",
+          "subjectId": "1a-sub-11",
+          "semester": 1,
+          "bacaAngka": 8,
+          "bacaHuruf": "Delapan",
+          "tulisAngka": 8.5,
+          "tulisHuruf": "Delapan Koma Lima",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-1",
+          "subjectId": "1a-sub-11",
+          "semester": 2,
+          "bacaAngka": 8.3,
+          "bacaHuruf": "Delapan Koma Tiga",
+          "tulisAngka": 8.7,
+          "tulisHuruf": "Delapan Koma Tujuh",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-1",
+          "subjectId": "1a-sub-12",
+          "semester": 1,
+          "bacaAngka": 7.5,
+          "bacaHuruf": "Tujuh Koma Lima",
+          "tulisAngka": 8,
+          "tulisHuruf": "Delapan",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-1",
+          "subjectId": "1a-sub-12",
+          "semester": 2,
+          "bacaAngka": 7.8,
+          "bacaHuruf": "Tujuh Koma Delapan",
+          "tulisAngka": 8.2,
+          "tulisHuruf": "Delapan Koma Dua",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-1",
+          "subjectId": "1a-sub-13",
+          "semester": 1,
+          "bacaAngka": 8,
+          "bacaHuruf": "Delapan",
+          "tulisAngka": 7.5,
+          "tulisHuruf": "Tujuh Koma Lima",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-1",
+          "subjectId": "1a-sub-13",
+          "semester": 2,
+          "bacaAngka": 8.3,
+          "bacaHuruf": "Delapan Koma Tiga",
+          "tulisAngka": 7.7,
+          "tulisHuruf": "Tujuh Koma Tujuh",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-1",
+          "subjectId": "1a-sub-14",
+          "semester": 1,
+          "bacaAngka": 7.5,
+          "bacaHuruf": "Tujuh Koma Lima",
+          "tulisAngka": 8,
+          "tulisHuruf": "Delapan",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-1",
+          "subjectId": "1a-sub-14",
+          "semester": 2,
+          "bacaAngka": 7.8,
+          "bacaHuruf": "Tujuh Koma Delapan",
+          "tulisAngka": 8.2,
+          "tulisHuruf": "Delapan Koma Dua",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-1",
+          "subjectId": "1a-sub-15",
+          "semester": 1,
+          "bacaAngka": 7,
+          "bacaHuruf": "Tujuh",
+          "tulisAngka": 7.5,
+          "tulisHuruf": "Tujuh Koma Lima",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-1",
+          "subjectId": "1a-sub-15",
+          "semester": 2,
+          "bacaAngka": 7.3,
+          "bacaHuruf": "Tujuh Koma Tiga",
+          "tulisAngka": 7.7,
+          "tulisHuruf": "Tujuh Koma Tujuh",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-1",
+          "subjectId": "1a-sub-16",
+          "semester": 1,
+          "bacaAngka": 7.5,
+          "bacaHuruf": "Tujuh Koma Lima",
+          "tulisAngka": 7.5,
+          "tulisHuruf": "Tujuh Koma Lima",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-1",
+          "subjectId": "1a-sub-16",
+          "semester": 2,
+          "bacaAngka": 7.8,
+          "bacaHuruf": "Tujuh Koma Delapan",
+          "tulisAngka": 7.7,
+          "tulisHuruf": "Tujuh Koma Tujuh",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-1",
+          "subjectId": "1a-sub-17",
+          "semester": 1,
+          "bacaAngka": 8.5,
+          "bacaHuruf": "Delapan Koma Lima",
+          "tulisAngka": 9,
+          "tulisHuruf": "Sembilan",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-1",
+          "subjectId": "1a-sub-17",
+          "semester": 2,
+          "bacaAngka": 8.8,
+          "bacaHuruf": "Delapan Koma Delapan",
+          "tulisAngka": 9.2,
+          "tulisHuruf": "Sembilan Koma Dua",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-2",
+          "subjectId": "1a-sub-1",
+          "semester": 1,
+          "bacaAngka": 7.5,
+          "bacaHuruf": "Tujuh Koma Lima",
+          "tulisAngka": 6.8,
+          "tulisHuruf": "Enam Koma Delapan",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-2",
+          "subjectId": "1a-sub-1",
+          "semester": 2,
+          "bacaAngka": 7.8,
+          "bacaHuruf": "Tujuh Koma Delapan",
+          "tulisAngka": 7,
+          "tulisHuruf": "Tujuh",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-2",
+          "subjectId": "1a-sub-2",
+          "semester": 1,
+          "bacaAngka": 7.5,
+          "bacaHuruf": "Tujuh Koma Lima",
+          "tulisAngka": 5.5,
+          "tulisHuruf": "Lima Koma Lima",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-2",
+          "subjectId": "1a-sub-2",
+          "semester": 2,
+          "bacaAngka": 7.8,
+          "bacaHuruf": "Tujuh Koma Delapan",
+          "tulisAngka": 5.7,
+          "tulisHuruf": "Lima Koma Tujuh",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-2",
+          "subjectId": "1a-sub-3",
+          "semester": 1,
+          "bacaAngka": 6.5,
+          "bacaHuruf": "Enam Koma Lima",
+          "tulisAngka": 5,
+          "tulisHuruf": "Lima",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-2",
+          "subjectId": "1a-sub-3",
+          "semester": 2,
+          "bacaAngka": 6.8,
+          "bacaHuruf": "Enam Koma Delapan",
+          "tulisAngka": 5.2,
+          "tulisHuruf": "Lima Koma Dua",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-2",
+          "subjectId": "1a-sub-4",
+          "semester": 1,
+          "bacaAngka": 7,
+          "bacaHuruf": "Tujuh",
+          "tulisAngka": 6.5,
+          "tulisHuruf": "Enam Koma Lima",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-2",
+          "subjectId": "1a-sub-4",
+          "semester": 2,
+          "bacaAngka": 7.3,
+          "bacaHuruf": "Tujuh Koma Tiga",
+          "tulisAngka": 6.7,
+          "tulisHuruf": "Enam Koma Tujuh",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-2",
+          "subjectId": "1a-sub-5",
+          "semester": 1,
+          "bacaAngka": 8,
+          "bacaHuruf": "Delapan",
+          "tulisAngka": 7,
+          "tulisHuruf": "Tujuh",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-2",
+          "subjectId": "1a-sub-5",
+          "semester": 2,
+          "bacaAngka": 8.3,
+          "bacaHuruf": "Delapan Koma Tiga",
+          "tulisAngka": 7.2,
+          "tulisHuruf": "Tujuh Koma Dua",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-2",
+          "subjectId": "1a-sub-6",
+          "semester": 1,
+          "bacaAngka": 7,
+          "bacaHuruf": "Tujuh",
+          "tulisAngka": 8.5,
+          "tulisHuruf": "Delapan Koma Lima",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-2",
+          "subjectId": "1a-sub-6",
+          "semester": 2,
+          "bacaAngka": 7.3,
+          "bacaHuruf": "Tujuh Koma Tiga",
+          "tulisAngka": 8.7,
+          "tulisHuruf": "Delapan Koma Tujuh",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-2",
+          "subjectId": "1a-sub-7",
+          "semester": 1,
+          "bacaAngka": 7.5,
+          "bacaHuruf": "Tujuh Koma Lima",
+          "tulisAngka": 8,
+          "tulisHuruf": "Delapan",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-2",
+          "subjectId": "1a-sub-7",
+          "semester": 2,
+          "bacaAngka": 7.8,
+          "bacaHuruf": "Tujuh Koma Delapan",
+          "tulisAngka": 8.2,
+          "tulisHuruf": "Delapan Koma Dua",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-2",
+          "subjectId": "1a-sub-8",
+          "semester": 1,
+          "bacaAngka": 6,
+          "bacaHuruf": "Enam",
+          "tulisAngka": 7.5,
+          "tulisHuruf": "Tujuh Koma Lima",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-2",
+          "subjectId": "1a-sub-8",
+          "semester": 2,
+          "bacaAngka": 6.3,
+          "bacaHuruf": "Enam Koma Tiga",
+          "tulisAngka": 7.7,
+          "tulisHuruf": "Tujuh Koma Tujuh",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-2",
+          "subjectId": "1a-sub-9",
+          "semester": 1,
+          "bacaAngka": 7.5,
+          "bacaHuruf": "Tujuh Koma Lima",
+          "tulisAngka": 7.5,
+          "tulisHuruf": "Tujuh Koma Lima",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-2",
+          "subjectId": "1a-sub-9",
+          "semester": 2,
+          "bacaAngka": 7.8,
+          "bacaHuruf": "Tujuh Koma Delapan",
+          "tulisAngka": 7.7,
+          "tulisHuruf": "Tujuh Koma Tujuh",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-2",
+          "subjectId": "1a-sub-10",
+          "semester": 1,
+          "bacaAngka": 7,
+          "bacaHuruf": "Tujuh",
+          "tulisAngka": 6.5,
+          "tulisHuruf": "Enam Koma Lima",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-2",
+          "subjectId": "1a-sub-10",
+          "semester": 2,
+          "bacaAngka": 7.3,
+          "bacaHuruf": "Tujuh Koma Tiga",
+          "tulisAngka": 6.7,
+          "tulisHuruf": "Enam Koma Tujuh",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-2",
+          "subjectId": "1a-sub-11",
+          "semester": 1,
+          "bacaAngka": 6.5,
+          "bacaHuruf": "Enam Koma Lima",
+          "tulisAngka": 7,
+          "tulisHuruf": "Tujuh",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-2",
+          "subjectId": "1a-sub-11",
+          "semester": 2,
+          "bacaAngka": 6.8,
+          "bacaHuruf": "Enam Koma Delapan",
+          "tulisAngka": 7.2,
+          "tulisHuruf": "Tujuh Koma Dua",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-2",
+          "subjectId": "1a-sub-12",
+          "semester": 1,
+          "bacaAngka": 6.5,
+          "bacaHuruf": "Enam Koma Lima",
+          "tulisAngka": 6.8,
+          "tulisHuruf": "Enam Koma Delapan",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-2",
+          "subjectId": "1a-sub-12",
+          "semester": 2,
+          "bacaAngka": 6.8,
+          "bacaHuruf": "Enam Koma Delapan",
+          "tulisAngka": 7,
+          "tulisHuruf": "Tujuh",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-2",
+          "subjectId": "1a-sub-13",
+          "semester": 1,
+          "bacaAngka": 6.5,
+          "bacaHuruf": "Enam Koma Lima",
+          "tulisAngka": 7,
+          "tulisHuruf": "Tujuh",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-2",
+          "subjectId": "1a-sub-13",
+          "semester": 2,
+          "bacaAngka": 6.8,
+          "bacaHuruf": "Enam Koma Delapan",
+          "tulisAngka": 7.2,
+          "tulisHuruf": "Tujuh Koma Dua",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-2",
+          "subjectId": "1a-sub-14",
+          "semester": 1,
+          "bacaAngka": 6,
+          "bacaHuruf": "Enam",
+          "tulisAngka": 6.5,
+          "tulisHuruf": "Enam Koma Lima",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-2",
+          "subjectId": "1a-sub-14",
+          "semester": 2,
+          "bacaAngka": 6.3,
+          "bacaHuruf": "Enam Koma Tiga",
+          "tulisAngka": 6.7,
+          "tulisHuruf": "Enam Koma Tujuh",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-2",
+          "subjectId": "1a-sub-15",
+          "semester": 1,
+          "bacaAngka": 5.5,
+          "bacaHuruf": "Lima Koma Lima",
+          "tulisAngka": 6,
+          "tulisHuruf": "Enam",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-2",
+          "subjectId": "1a-sub-15",
+          "semester": 2,
+          "bacaAngka": 5.8,
+          "bacaHuruf": "Lima Koma Delapan",
+          "tulisAngka": 6.2,
+          "tulisHuruf": "Enam Koma Dua",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-2",
+          "subjectId": "1a-sub-16",
+          "semester": 1,
+          "bacaAngka": 6,
+          "bacaHuruf": "Enam",
+          "tulisAngka": 6.5,
+          "tulisHuruf": "Enam Koma Lima",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-2",
+          "subjectId": "1a-sub-16",
+          "semester": 2,
+          "bacaAngka": 6.3,
+          "bacaHuruf": "Enam Koma Tiga",
+          "tulisAngka": 6.7,
+          "tulisHuruf": "Enam Koma Tujuh",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-2",
+          "subjectId": "1a-sub-17",
+          "semester": 1,
+          "bacaAngka": 7.5,
+          "bacaHuruf": "Tujuh Koma Lima",
+          "tulisAngka": 7.8,
+          "tulisHuruf": "Tujuh Koma Delapan",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-2",
+          "subjectId": "1a-sub-17",
+          "semester": 2,
+          "bacaAngka": 7.8,
+          "bacaHuruf": "Tujuh Koma Delapan",
+          "tulisAngka": 8,
+          "tulisHuruf": "Delapan",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-3",
+          "subjectId": "1a-sub-1",
+          "semester": 1,
+          "bacaAngka": 8.5,
+          "bacaHuruf": "Delapan Koma Lima",
+          "tulisAngka": 9,
+          "tulisHuruf": "Sembilan",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-3",
+          "subjectId": "1a-sub-1",
+          "semester": 2,
+          "bacaAngka": 8.8,
+          "bacaHuruf": "Delapan Koma Delapan",
+          "tulisAngka": 9.2,
+          "tulisHuruf": "Sembilan Koma Dua",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-3",
+          "subjectId": "1a-sub-2",
+          "semester": 1,
+          "bacaAngka": 8.5,
+          "bacaHuruf": "Delapan Koma Lima",
+          "tulisAngka": 8.5,
+          "tulisHuruf": "Delapan Koma Lima",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-3",
+          "subjectId": "1a-sub-2",
+          "semester": 2,
+          "bacaAngka": 8.8,
+          "bacaHuruf": "Delapan Koma Delapan",
+          "tulisAngka": 8.7,
+          "tulisHuruf": "Delapan Koma Tujuh",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-3",
+          "subjectId": "1a-sub-3",
+          "semester": 1,
+          "bacaAngka": 8.5,
+          "bacaHuruf": "Delapan Koma Lima",
+          "tulisAngka": 8.5,
+          "tulisHuruf": "Delapan Koma Lima",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-3",
+          "subjectId": "1a-sub-3",
+          "semester": 2,
+          "bacaAngka": 8.8,
+          "bacaHuruf": "Delapan Koma Delapan",
+          "tulisAngka": 8.7,
+          "tulisHuruf": "Delapan Koma Tujuh",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-3",
+          "subjectId": "1a-sub-4",
+          "semester": 1,
+          "bacaAngka": 8.5,
+          "bacaHuruf": "Delapan Koma Lima",
+          "tulisAngka": 8,
+          "tulisHuruf": "Delapan",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-3",
+          "subjectId": "1a-sub-4",
+          "semester": 2,
+          "bacaAngka": 8.8,
+          "bacaHuruf": "Delapan Koma Delapan",
+          "tulisAngka": 8.2,
+          "tulisHuruf": "Delapan Koma Dua",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-3",
+          "subjectId": "1a-sub-5",
+          "semester": 1,
+          "bacaAngka": 9,
+          "bacaHuruf": "Sembilan",
+          "tulisAngka": 9.5,
+          "tulisHuruf": "Sembilan Koma Lima",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-3",
+          "subjectId": "1a-sub-5",
+          "semester": 2,
+          "bacaAngka": 9.3,
+          "bacaHuruf": "Sembilan Koma Tiga",
+          "tulisAngka": 9.7,
+          "tulisHuruf": "Sembilan Koma Tujuh",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-3",
+          "subjectId": "1a-sub-6",
+          "semester": 1,
+          "bacaAngka": 8.5,
+          "bacaHuruf": "Delapan Koma Lima",
+          "tulisAngka": 9,
+          "tulisHuruf": "Sembilan",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-3",
+          "subjectId": "1a-sub-6",
+          "semester": 2,
+          "bacaAngka": 8.8,
+          "bacaHuruf": "Delapan Koma Delapan",
+          "tulisAngka": 9.2,
+          "tulisHuruf": "Sembilan Koma Dua",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-3",
+          "subjectId": "1a-sub-7",
+          "semester": 1,
+          "bacaAngka": 9,
+          "bacaHuruf": "Sembilan",
+          "tulisAngka": 9.5,
+          "tulisHuruf": "Sembilan Koma Lima",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-3",
+          "subjectId": "1a-sub-7",
+          "semester": 2,
+          "bacaAngka": 9.3,
+          "bacaHuruf": "Sembilan Koma Tiga",
+          "tulisAngka": 9.7,
+          "tulisHuruf": "Sembilan Koma Tujuh",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-3",
+          "subjectId": "1a-sub-8",
+          "semester": 1,
+          "bacaAngka": 8.5,
+          "bacaHuruf": "Delapan Koma Lima",
+          "tulisAngka": 9,
+          "tulisHuruf": "Sembilan",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-3",
+          "subjectId": "1a-sub-8",
+          "semester": 2,
+          "bacaAngka": 8.8,
+          "bacaHuruf": "Delapan Koma Delapan",
+          "tulisAngka": 9.2,
+          "tulisHuruf": "Sembilan Koma Dua",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-3",
+          "subjectId": "1a-sub-9",
+          "semester": 1,
+          "bacaAngka": 9,
+          "bacaHuruf": "Sembilan",
+          "tulisAngka": 9,
+          "tulisHuruf": "Sembilan",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-3",
+          "subjectId": "1a-sub-9",
+          "semester": 2,
+          "bacaAngka": 9.3,
+          "bacaHuruf": "Sembilan Koma Tiga",
+          "tulisAngka": 9.2,
+          "tulisHuruf": "Sembilan Koma Dua",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-3",
+          "subjectId": "1a-sub-10",
+          "semester": 1,
+          "bacaAngka": 8.5,
+          "bacaHuruf": "Delapan Koma Lima",
+          "tulisAngka": 8.5,
+          "tulisHuruf": "Delapan Koma Lima",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-3",
+          "subjectId": "1a-sub-10",
+          "semester": 2,
+          "bacaAngka": 8.8,
+          "bacaHuruf": "Delapan Koma Delapan",
+          "tulisAngka": 8.7,
+          "tulisHuruf": "Delapan Koma Tujuh",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-3",
+          "subjectId": "1a-sub-11",
+          "semester": 1,
+          "bacaAngka": 8.5,
+          "bacaHuruf": "Delapan Koma Lima",
+          "tulisAngka": 9,
+          "tulisHuruf": "Sembilan",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-3",
+          "subjectId": "1a-sub-11",
+          "semester": 2,
+          "bacaAngka": 8.8,
+          "bacaHuruf": "Delapan Koma Delapan",
+          "tulisAngka": 9.2,
+          "tulisHuruf": "Sembilan Koma Dua",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-3",
+          "subjectId": "1a-sub-12",
+          "semester": 1,
+          "bacaAngka": 8.5,
+          "bacaHuruf": "Delapan Koma Lima",
+          "tulisAngka": 8.5,
+          "tulisHuruf": "Delapan Koma Lima",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-3",
+          "subjectId": "1a-sub-12",
+          "semester": 2,
+          "bacaAngka": 8.8,
+          "bacaHuruf": "Delapan Koma Delapan",
+          "tulisAngka": 8.7,
+          "tulisHuruf": "Delapan Koma Tujuh",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-3",
+          "subjectId": "1a-sub-13",
+          "semester": 1,
+          "bacaAngka": 8.5,
+          "bacaHuruf": "Delapan Koma Lima",
+          "tulisAngka": 8.5,
+          "tulisHuruf": "Delapan Koma Lima",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-3",
+          "subjectId": "1a-sub-13",
+          "semester": 2,
+          "bacaAngka": 8.8,
+          "bacaHuruf": "Delapan Koma Delapan",
+          "tulisAngka": 8.7,
+          "tulisHuruf": "Delapan Koma Tujuh",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-3",
+          "subjectId": "1a-sub-14",
+          "semester": 1,
+          "bacaAngka": 8,
+          "bacaHuruf": "Delapan",
+          "tulisAngka": 8.5,
+          "tulisHuruf": "Delapan Koma Lima",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-3",
+          "subjectId": "1a-sub-14",
+          "semester": 2,
+          "bacaAngka": 8.3,
+          "bacaHuruf": "Delapan Koma Tiga",
+          "tulisAngka": 8.7,
+          "tulisHuruf": "Delapan Koma Tujuh",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-3",
+          "subjectId": "1a-sub-15",
+          "semester": 1,
+          "bacaAngka": 8,
+          "bacaHuruf": "Delapan",
+          "tulisAngka": 8.5,
+          "tulisHuruf": "Delapan Koma Lima",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-3",
+          "subjectId": "1a-sub-15",
+          "semester": 2,
+          "bacaAngka": 8.3,
+          "bacaHuruf": "Delapan Koma Tiga",
+          "tulisAngka": 8.7,
+          "tulisHuruf": "Delapan Koma Tujuh",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-3",
+          "subjectId": "1a-sub-16",
+          "semester": 1,
+          "bacaAngka": 8,
+          "bacaHuruf": "Delapan",
+          "tulisAngka": 8,
+          "tulisHuruf": "Delapan",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-3",
+          "subjectId": "1a-sub-16",
+          "semester": 2,
+          "bacaAngka": 8.3,
+          "bacaHuruf": "Delapan Koma Tiga",
+          "tulisAngka": 8.2,
+          "tulisHuruf": "Delapan Koma Dua",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-3",
+          "subjectId": "1a-sub-17",
+          "semester": 1,
+          "bacaAngka": 9,
+          "bacaHuruf": "Sembilan",
+          "tulisAngka": 9.5,
+          "tulisHuruf": "Sembilan Koma Lima",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-1a-3",
+          "subjectId": "1a-sub-17",
+          "semester": 2,
+          "bacaAngka": 9.3,
+          "bacaHuruf": "Sembilan Koma Tiga",
+          "tulisAngka": 9.7,
+          "tulisHuruf": "Sembilan Koma Tujuh",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        }
+      ],
+      "periodicAssessments": [],
+      "extras": [
+        {
+          "studentId": "st-1a-1",
+          "semester": 1,
+          "sakit": 1,
+          "izin": 0,
+          "tanpaKeterangan": 0,
+          "akhlaq": "Baik",
+          "catatanWaliKelas": "Pertahankan kedisiplinan dalam muthalaah kitab kuning dan sholat berjamaah.",
+          "kenaikanStatus": "",
+          "kenaikanKelas": ""
+        },
+        {
+          "studentId": "st-1a-1",
+          "semester": 2,
+          "sakit": 0,
+          "izin": 1,
+          "tanpaKeterangan": 0,
+          "akhlaq": "Baik",
+          "catatanWaliKelas": "Alhamdulillah nilai Fak Wajib sangat baik. Terus tingkatkan hafalan kaidah Nahwu dan Shoraf.",
+          "kenaikanStatus": "naik",
+          "kenaikanKelas": "2A"
+        },
+        {
+          "studentId": "st-1a-2",
+          "semester": 1,
+          "sakit": 2,
+          "izin": 1,
+          "tanpaKeterangan": 0,
+          "akhlaq": "Baik",
+          "catatanWaliKelas": "Perlu pendampingan tambahan pada Tauhid dan Fiqh tulisan.",
+          "kenaikanStatus": "",
+          "kenaikanKelas": ""
+        },
+        {
+          "studentId": "st-1a-2",
+          "semester": 2,
+          "sakit": 1,
+          "izin": 1,
+          "tanpaKeterangan": 0,
+          "akhlaq": "Baik",
+          "catatanWaliKelas": "Menunjukkan perkembangan yang menggembirakan di semester genap. Tetap istiqamah.",
+          "kenaikanStatus": "naik",
+          "kenaikanKelas": "2A"
+        },
+        {
+          "studentId": "st-1a-3",
+          "semester": 1,
+          "sakit": 0,
+          "izin": 0,
+          "tanpaKeterangan": 0,
+          "akhlaq": "Baik",
+          "catatanWaliKelas": "Sangat menonjol dalam Fiqh dan Bahasa Arab. Jadilah teladan bagi santri lain.",
+          "kenaikanStatus": "",
+          "kenaikanKelas": ""
+        },
+        {
+          "studentId": "st-1a-3",
+          "semester": 2,
+          "sakit": 0,
+          "izin": 0,
+          "tanpaKeterangan": 0,
+          "akhlaq": "Baik",
+          "catatanWaliKelas": "Prestasi sangat memuaskan dan kehadiran sempurna sepanjang tahun ajaran.",
+          "kenaikanStatus": "naik",
+          "kenaikanKelas": "2A"
+        }
+      ],
+      "dailyAttendance": [
+        {
+          "date": "2026-08-03",
+          "semester": 1,
+          "absentStatuses": {
+            "st-1a-1": "sakit",
+            "st-1a-2": "izin"
+          },
+          "notes": {
+            "st-1a-1": "Demam ringan",
+            "st-1a-2": "Acara keluarga"
+          }
+        },
+        {
+          "date": "2026-08-04",
+          "semester": 1,
+          "absentStatuses": {
+            "st-1a-2": "sakit"
+          },
+          "notes": {
+            "st-1a-2": "Istirahat di klinik pondok"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kelas-1b",
+      "name": "Kelas 1B",
+      "tingkat": "Tingkat 1 (Wustha/Ula)",
+      "academicYear": "2026-2027 M",
+      "waliKelas": "Ustadz Muhammad Ridwan",
+      "pinHash": null,
+      "subjects": [
+        {
+          "id": "1b-sub-1",
+          "name": "Shoraf",
+          "order": 1,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "1b-sub-2",
+          "name": "Nahwu",
+          "order": 2,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "1b-sub-3",
+          "name": "Tauhid",
+          "order": 3,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "1b-sub-4",
+          "name": "Fiqh",
+          "order": 4,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "1b-sub-5",
+          "name": "Faraidl",
+          "order": 5,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "1b-sub-6",
+          "name": "Tajwid",
+          "order": 6,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "1b-sub-7",
+          "name": "Akhlaq",
+          "order": 7,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "1b-sub-8",
+          "name": "Tafsir",
+          "order": 8,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "1b-sub-9",
+          "name": "Hadits",
+          "order": 9,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "1b-sub-10",
+          "name": "Tarikh",
+          "order": 10,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "1b-sub-11",
+          "name": "Ushul / Qawa'idl Fiqh",
+          "order": 11,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "1b-sub-12",
+          "name": "Ushul Tafsir",
+          "order": 12,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "1b-sub-13",
+          "name": "Ushul Hadits",
+          "order": 13,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "1b-sub-14",
+          "name": "Balaghah",
+          "order": 14,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "1b-sub-15",
+          "name": "Mantiq",
+          "order": 15,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "1b-sub-16",
+          "name": "Arudl",
+          "order": 16,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "1b-sub-17",
+          "name": "Bahasa Arab",
+          "order": 17,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        }
+      ],
+      "students": [],
+      "grades": [],
+      "periodicAssessments": [],
+      "extras": [],
+      "dailyAttendance": []
+    },
+    {
+      "id": "kelas-2a",
+      "name": "Kelas 2A",
+      "tingkat": "Tingkat 2",
+      "academicYear": "2026-2027 M",
+      "waliKelas": "Ustadz H. Abdurrahman, Lc.",
+      "pinHash": null,
+      "subjects": [
+        {
+          "id": "2a-sub-1",
+          "name": "Shoraf",
+          "order": 1,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "2a-sub-2",
+          "name": "Nahwu",
+          "order": 2,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "2a-sub-3",
+          "name": "Tauhid",
+          "order": 3,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "2a-sub-4",
+          "name": "Fiqh",
+          "order": 4,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "2a-sub-5",
+          "name": "Faraidl",
+          "order": 5,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "2a-sub-6",
+          "name": "Tajwid",
+          "order": 6,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "2a-sub-7",
+          "name": "Akhlaq",
+          "order": 7,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "2a-sub-8",
+          "name": "Tafsir",
+          "order": 8,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "2a-sub-9",
+          "name": "Hadits",
+          "order": 9,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "2a-sub-10",
+          "name": "Tarikh",
+          "order": 10,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "2a-sub-11",
+          "name": "Ushul / Qawa'idl Fiqh",
+          "order": 11,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "2a-sub-12",
+          "name": "Ushul Tafsir",
+          "order": 12,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "2a-sub-13",
+          "name": "Ushul Hadits",
+          "order": 13,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "2a-sub-14",
+          "name": "Balaghah",
+          "order": 14,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "2a-sub-15",
+          "name": "Mantiq",
+          "order": 15,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "2a-sub-16",
+          "name": "Arudl",
+          "order": 16,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "2a-sub-17",
+          "name": "Bahasa Arab",
+          "order": 17,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        }
+      ],
+      "students": [],
+      "grades": [],
+      "periodicAssessments": [],
+      "extras": [],
+      "dailyAttendance": []
+    },
+    {
+      "id": "kelas-1a-2025",
+      "name": "Kelas 1A",
+      "tingkat": "Tingkat 1 (Arsip)",
+      "academicYear": "2025 / 2026",
+      "waliKelas": "Ustadz Ahmad Fauzi, S.Pd.I",
+      "pinHash": null,
+      "subjects": [
+        {
+          "id": "arch-1a-sub-1",
+          "name": "Shoraf",
+          "order": 1,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "arch-1a-sub-2",
+          "name": "Nahwu",
+          "order": 2,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "arch-1a-sub-3",
+          "name": "Tauhid",
+          "order": 3,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "arch-1a-sub-4",
+          "name": "Fiqh",
+          "order": 4,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "arch-1a-sub-5",
+          "name": "Faraidl",
+          "order": 5,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "arch-1a-sub-6",
+          "name": "Tajwid",
+          "order": 6,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "arch-1a-sub-7",
+          "name": "Akhlaq",
+          "order": 7,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "arch-1a-sub-8",
+          "name": "Tafsir",
+          "order": 8,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "arch-1a-sub-9",
+          "name": "Hadits",
+          "order": 9,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "arch-1a-sub-10",
+          "name": "Tarikh",
+          "order": 10,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "arch-1a-sub-11",
+          "name": "Ushul / Qawa'idl Fiqh",
+          "order": 11,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "arch-1a-sub-12",
+          "name": "Ushul Tafsir",
+          "order": 12,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "arch-1a-sub-13",
+          "name": "Ushul Hadits",
+          "order": 13,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "arch-1a-sub-14",
+          "name": "Balaghah",
+          "order": 14,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "arch-1a-sub-15",
+          "name": "Mantiq",
+          "order": 15,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "arch-1a-sub-16",
+          "name": "Arudl",
+          "order": 16,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        },
+        {
+          "id": "arch-1a-sub-17",
+          "name": "Bahasa Arab",
+          "order": 17,
+          "bacaPercent": 50,
+          "tulisPercent": 50,
+          "absensiPercent": 0,
+          "componentWeights": {
+            "enabled": false,
+            "tugasPercent": 20,
+            "ulanganPercent": 30,
+            "ujianPercent": 50
+          },
+          "isWajib": false
+        }
+      ],
+      "students": [
+        {
+          "id": "st-arch-1",
+          "classId": "kelas-1a-2025",
+          "noInduk": "2025001",
+          "namaLengkap": "Muhammad Sahal",
+          "statusAktif": "aktif",
+          "jenisKelamin": "Laki-laki",
+          "tempatLahir": "Barabai",
+          "tanggalLahir": "14 Rabiul Awal 1433 H / 7 Februari 2012",
+          "agama": "Islam",
+          "anakKe": "2 (Dua)",
+          "statusKeluarga": "Anak Kandung",
+          "alamatSantri": "Jl. Murakata No. 18, Barabai, Kab. Hulu Sungai Tengah",
+          "diterimaKelas": "1A (Satu A)",
+          "diterimaTanggal": "15 Juli 2026",
+          "sekolahAsalNama": "MIN 1 Hulu Sungai Tengah",
+          "sekolahAsalAlamat": "Barabai, Kalimantan Selatan",
+          "noSttb": "MI-15/00412/2026",
+          "namaAyah": "H. Muhammad Yusuf",
+          "namaIbu": "Hj. Siti Fatimah",
+          "alamatOrtu": "Jl. Murakata No. 18, Barabai, Kab. Hulu Sungai Tengah",
+          "pekerjaanOrtu": "Wiraswasta",
+          "namaWali": "-",
+          "alamatWali": "-",
+          "pekerjaanWali": "-"
+        }
+      ],
+      "grades": [
+        {
+          "studentId": "st-arch-1",
+          "subjectId": "arch-1a-sub-1",
+          "semester": 2,
+          "bacaAngka": 8,
+          "bacaHuruf": "Delapan",
+          "tulisAngka": 8.5,
+          "tulisHuruf": "Delapan Koma Lima",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-arch-1",
+          "subjectId": "arch-1a-sub-2",
+          "semester": 2,
+          "bacaAngka": 8,
+          "bacaHuruf": "Delapan",
+          "tulisAngka": 8.5,
+          "tulisHuruf": "Delapan Koma Lima",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-arch-1",
+          "subjectId": "arch-1a-sub-3",
+          "semester": 2,
+          "bacaAngka": 8,
+          "bacaHuruf": "Delapan",
+          "tulisAngka": 8.5,
+          "tulisHuruf": "Delapan Koma Lima",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-arch-1",
+          "subjectId": "arch-1a-sub-4",
+          "semester": 2,
+          "bacaAngka": 8,
+          "bacaHuruf": "Delapan",
+          "tulisAngka": 8.5,
+          "tulisHuruf": "Delapan Koma Lima",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-arch-1",
+          "subjectId": "arch-1a-sub-5",
+          "semester": 2,
+          "bacaAngka": 8,
+          "bacaHuruf": "Delapan",
+          "tulisAngka": 8.5,
+          "tulisHuruf": "Delapan Koma Lima",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-arch-1",
+          "subjectId": "arch-1a-sub-6",
+          "semester": 2,
+          "bacaAngka": 8,
+          "bacaHuruf": "Delapan",
+          "tulisAngka": 8.5,
+          "tulisHuruf": "Delapan Koma Lima",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-arch-1",
+          "subjectId": "arch-1a-sub-7",
+          "semester": 2,
+          "bacaAngka": 8,
+          "bacaHuruf": "Delapan",
+          "tulisAngka": 8.5,
+          "tulisHuruf": "Delapan Koma Lima",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-arch-1",
+          "subjectId": "arch-1a-sub-8",
+          "semester": 2,
+          "bacaAngka": 8,
+          "bacaHuruf": "Delapan",
+          "tulisAngka": 8.5,
+          "tulisHuruf": "Delapan Koma Lima",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-arch-1",
+          "subjectId": "arch-1a-sub-9",
+          "semester": 2,
+          "bacaAngka": 8,
+          "bacaHuruf": "Delapan",
+          "tulisAngka": 8.5,
+          "tulisHuruf": "Delapan Koma Lima",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-arch-1",
+          "subjectId": "arch-1a-sub-10",
+          "semester": 2,
+          "bacaAngka": 8,
+          "bacaHuruf": "Delapan",
+          "tulisAngka": 8.5,
+          "tulisHuruf": "Delapan Koma Lima",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-arch-1",
+          "subjectId": "arch-1a-sub-11",
+          "semester": 2,
+          "bacaAngka": 8,
+          "bacaHuruf": "Delapan",
+          "tulisAngka": 8.5,
+          "tulisHuruf": "Delapan Koma Lima",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-arch-1",
+          "subjectId": "arch-1a-sub-12",
+          "semester": 2,
+          "bacaAngka": 8,
+          "bacaHuruf": "Delapan",
+          "tulisAngka": 8.5,
+          "tulisHuruf": "Delapan Koma Lima",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-arch-1",
+          "subjectId": "arch-1a-sub-13",
+          "semester": 2,
+          "bacaAngka": 8,
+          "bacaHuruf": "Delapan",
+          "tulisAngka": 8.5,
+          "tulisHuruf": "Delapan Koma Lima",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-arch-1",
+          "subjectId": "arch-1a-sub-14",
+          "semester": 2,
+          "bacaAngka": 8,
+          "bacaHuruf": "Delapan",
+          "tulisAngka": 8.5,
+          "tulisHuruf": "Delapan Koma Lima",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-arch-1",
+          "subjectId": "arch-1a-sub-15",
+          "semester": 2,
+          "bacaAngka": 8,
+          "bacaHuruf": "Delapan",
+          "tulisAngka": 8.5,
+          "tulisHuruf": "Delapan Koma Lima",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-arch-1",
+          "subjectId": "arch-1a-sub-16",
+          "semester": 2,
+          "bacaAngka": 8,
+          "bacaHuruf": "Delapan",
+          "tulisAngka": 8.5,
+          "tulisHuruf": "Delapan Koma Lima",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        },
+        {
+          "studentId": "st-arch-1",
+          "subjectId": "arch-1a-sub-17",
+          "semester": 2,
+          "bacaAngka": 8,
+          "bacaHuruf": "Delapan",
+          "tulisAngka": 8.5,
+          "tulisHuruf": "Delapan Koma Lima",
+          "tugas": null,
+          "ulangan": null,
+          "ujian": null
+        }
+      ],
+      "periodicAssessments": [],
+      "extras": [
+        {
+          "studentId": "st-arch-1",
+          "semester": 2,
+          "sakit": 0,
+          "izin": 0,
+          "tanpaKeterangan": 0,
+          "akhlaq": "Baik",
+          "catatanWaliKelas": "Arsip tahun ajaran 2025/2026.",
+          "kenaikanStatus": "naik",
+          "kenaikanKelas": "2A"
+        }
+      ],
+      "dailyAttendance": []
+    }
+  ]
+}

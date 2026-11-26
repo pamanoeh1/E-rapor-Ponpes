@@ -1,0 +1,6 @@
+{
+  "name": "E-Rapor Pondok Pesantren & Panti Yatama Nurul Muhibbin",
+  "description": "Sistem pengisian nilai rapor santri, impor/ekspor Excel, dan pencetakan massal F4 (Mail Merge) untuk Pondok Pesantren & Panti Yatama Nurul Muhibbin.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
